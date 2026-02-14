@@ -1,0 +1,488 @@
+<!doctype html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About Us | Corporate Excellence</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#308ce8",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 transition-colors duration-300"
+  >
+    <!-- Navigation Header -->
+    <nav class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+          <div class="flex items-center gap-2">
+            <a href="index.html" class="flex items-center gap-2">
+              <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                <span class="material-icons text-white">corporate_fare</span>
+              </div>
+              <span class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">CORP<span class="text-primary text-3xl leading-none">.</span></span>
+            </a>
+          </div>
+          <div class="hidden md:flex items-center space-x-10">
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="about.html">About</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="services.html">Services</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="news.html">News</a>
+          </div>
+          <div>
+            <a class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-semibold transition-all shadow-lg shadow-primary/20" href="cms.html">CMS Dashboard</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="relative py-20 lg:py-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-3xl">
+          <h1
+            class="text-4xl md:text-6xl font-extrabold text-slate-900 dark:text-white mb-6 leading-tight"
+          >
+            Pioneering the future of
+            <span class="text-primary">digital innovation</span>.
+          </h1>
+          <p
+            class="text-xl text-slate-600 dark:text-slate-400 mb-8 leading-relaxed"
+          >
+            We are a team of dedicated professionals driven by the pursuit of
+            excellence and the desire to make a lasting impact on the global
+            market.
+          </p>
+        </div>
+      </div>
+      <div
+        class="absolute right-0 top-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform origin-top-right"
+      ></div>
+    </header>
+    <!-- Vision & Mission -->
+    <section class="py-16 bg-white dark:bg-background-dark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Mission Card -->
+          <div
+            class="p-8 rounded-xl bg-primary/5 border border-primary/10 hover:border-primary/30 transition-all group"
+          >
+            <div
+              class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-6 text-white group-hover:scale-110 transition-transform"
+            >
+              <span class="material-icons">rocket_launch</span>
+            </div>
+            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">
+              Our Mission
+            </h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+              To empower businesses through cutting-edge technology solutions
+              that streamline operations, foster growth, and create meaningful
+              connections between brands and their audiences.
+            </p>
+          </div>
+          <!-- Vision Card -->
+          <div
+            class="p-8 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-primary/30 transition-all group"
+          >
+            <div
+              class="w-12 h-12 bg-slate-900 dark:bg-primary/20 rounded-lg flex items-center justify-center mb-6 text-white dark:text-primary group-hover:scale-110 transition-transform"
+            >
+              <span class="material-icons">visibility</span>
+            </div>
+            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">
+              Our Vision
+            </h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+              To be the world's most trusted partner for digital transformation,
+              recognized for our integrity, innovation, and unwavering
+              commitment to delivering exceptional value to our clients.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Timeline Section -->
+    <section
+      class="py-24 bg-background-light dark:bg-background-dark overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2
+            class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white"
+          >
+            Our Journey
+          </h2>
+          <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+        </div>
+        <div class="relative">
+          <!-- Center Line -->
+          <div
+            class="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-slate-200 dark:bg-slate-800 hidden md:block"
+          ></div>
+          <div class="space-y-12">
+            <!-- Milestone 1 -->
+            <div class="relative flex flex-col md:flex-row items-center">
+              <div class="md:w-1/2 flex justify-end md:pr-12 mb-4 md:mb-0">
+                <div class="text-right">
+                  <span class="text-primary font-bold text-xl mb-1 block"
+                    >2012</span
+                  >
+                  <h4
+                    class="text-xl font-bold text-slate-900 dark:text-white mb-2"
+                  >
+                    The Inception
+                  </h4>
+                  <p
+                    class="text-slate-600 dark:text-slate-400 max-w-sm ml-auto"
+                  >
+                    Started in a small garage with a big vision to change the
+                    software landscape.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary ring-4 ring-white dark:ring-background-dark z-10 hidden md:block"
+              ></div>
+              <div class="md:w-1/2 md:pl-12"></div>
+            </div>
+            <!-- Milestone 2 -->
+            <div class="relative flex flex-col md:flex-row items-center">
+              <div class="md:w-1/2"></div>
+              <div
+                class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary ring-4 ring-white dark:ring-background-dark z-10 hidden md:block"
+              ></div>
+              <div class="md:w-1/2 flex justify-start md:pl-12 mb-4 md:mb-0">
+                <div class="text-left">
+                  <span class="text-primary font-bold text-xl mb-1 block"
+                    >2015</span
+                  >
+                  <h4
+                    class="text-xl font-bold text-slate-900 dark:text-white mb-2"
+                  >
+                    First Major Client
+                  </h4>
+                  <p class="text-slate-600 dark:text-slate-400 max-w-sm">
+                    Partnered with a Fortune 500 company, setting the stage for
+                    rapid scaling.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- Milestone 3 -->
+            <div class="relative flex flex-col md:flex-row items-center">
+              <div class="md:w-1/2 flex justify-end md:pr-12 mb-4 md:mb-0">
+                <div class="text-right">
+                  <span class="text-primary font-bold text-xl mb-1 block"
+                    >2018</span
+                  >
+                  <h4
+                    class="text-xl font-bold text-slate-900 dark:text-white mb-2"
+                  >
+                    Global Expansion
+                  </h4>
+                  <p
+                    class="text-slate-600 dark:text-slate-400 max-w-sm ml-auto"
+                  >
+                    Opened our first international offices in London and
+                    Singapore.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary ring-4 ring-white dark:ring-background-dark z-10 hidden md:block"
+              ></div>
+              <div class="md:w-1/2 md:pl-12"></div>
+            </div>
+            <!-- Milestone 4 -->
+            <div class="relative flex flex-col md:flex-row items-center">
+              <div class="md:w-1/2"></div>
+              <div
+                class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary ring-4 ring-white dark:ring-background-dark z-10 hidden md:block"
+              ></div>
+              <div class="md:w-1/2 flex justify-start md:pl-12">
+                <div class="text-left">
+                  <span class="text-primary font-bold text-xl mb-1 block"
+                    >2024</span
+                  >
+                  <h4
+                    class="text-xl font-bold text-slate-900 dark:text-white mb-2"
+                  >
+                    Leading the AI Wave
+                  </h4>
+                  <p class="text-slate-600 dark:text-slate-400 max-w-sm">
+                    Integrating advanced AI capabilities into our entire suite
+                    of enterprise tools.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Team Section -->
+    <section class="py-24 bg-white dark:bg-background-dark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between mb-12"
+        >
+          <div>
+            <h2
+              class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-4"
+            >
+              Meet Our Leadership
+            </h2>
+            <p class="text-slate-600 dark:text-slate-400 max-w-lg">
+              The brilliant minds behind our success, committed to driving
+              innovation and culture.
+            </p>
+          </div>
+          <div class="mt-6 md:mt-0">
+            <button
+              class="text-primary font-semibold flex items-center hover:gap-2 transition-all"
+            >
+              View All Team
+              <span class="material-icons ml-1">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Team Card 1 -->
+          <div class="group">
+            <div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-4">
+              <img
+                alt="CEO"
+                class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
+                data-alt="Professional male CEO portrait in suit"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXmp1V8osShZV-miw7j01iwjsnB2VfhAiIvmkWzMJZbM9UcA_JWx3fqQKxgJX3j2ZHKrb2V-GvCy_kG4lSpLATBd5YrkH65RTSknyl5MLDbpqxUGTLMsjhVjglOuJArQxqcNW42k1mcGSKvCRwQiT8C06hhIYmAQNLoVU7CD2lz5NJl2aEtWsPZ0hrdKUakZdcOfgzKPe_ffnddFE9416QYje7rUJIFrb2da2kygrU9VJDlFIHSSkzz4oxiLb1Qm_hi5FipxeIf2Y"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6"
+              >
+                <div class="flex gap-3">
+                  <a
+                    class="text-white hover:text-primary transition-colors"
+                    href="#"
+                    ><span class="material-icons text-xl">link</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 dark:text-white">
+              Alexander Chen
+            </h4>
+            <p class="text-primary font-medium">Chief Executive Officer</p>
+          </div>
+          <!-- Team Card 2 -->
+          <div class="group">
+            <div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-4">
+              <img
+                alt="CTO"
+                class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
+                data-alt="Professional female CTO portrait in office"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJsZ6fBTApiB8O1xlR0T43m6WouGJg7rW90BLe-I9lAGfnXjWVpbAn4B5RButKEcRpLTEPvrYiI32Gy9TlcnFuzODv-1w7SjBzfHRYzHCsKaph6pP0cWQlqdhofHH7yqo8WYcbLaRiapTV7rXasSXIHlnDU56a1wOwijE-Ybw2uVGG4s8_5Cyspmk6Uam86OtV4h7mpplv4vRJTMvKWDrAdNQMTJN9VNXTv56TNSu3kIYPs-Ib6pxMbhqF7uHCjDh8FkppCiw5OU4"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6"
+              >
+                <div class="flex gap-3">
+                  <a
+                    class="text-white hover:text-primary transition-colors"
+                    href="#"
+                    ><span class="material-icons text-xl">link</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 dark:text-white">
+              Sarah Jenkins
+            </h4>
+            <p class="text-primary font-medium">Chief Technology Officer</p>
+          </div>
+          <!-- Team Card 3 -->
+          <div class="group">
+            <div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-4">
+              <img
+                alt="COO"
+                class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
+                data-alt="Confident male COO standing in modern building"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO3e1_k0-TkHmSsjWsmgJCpytA25H1kuW_Z8Es7cfZRa3yT9LDndVu2Qm1qhCX5tP_6paDNZbf6or9wLbDaVO5gINBlTuIeP2Kk6KBLT1YrnnGHSDrDh34vLLHf_glevfdTNdD_YsFCh66RaOnKyr_PDRdOd9tK8NOqKr91nkKYJAwNB5M9onwpUIbZCvUpwCQWPxNUt49qct8ZVG88EARyUo6qG8akjxXCs1QC_bSLz0dUJjyqL0UmVfc6q8_NUmGBf1xUrKhgu0"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6"
+              >
+                <div class="flex gap-3">
+                  <a
+                    class="text-white hover:text-primary transition-colors"
+                    href="#"
+                    ><span class="material-icons text-xl">link</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 dark:text-white">
+              Marcus Thorne
+            </h4>
+            <p class="text-primary font-medium">Operations Director</p>
+          </div>
+          <!-- Team Card 4 -->
+          <div class="group">
+            <div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-4">
+              <img
+                alt="CMO"
+                class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
+                data-alt="Smiling professional female marketing lead portrait"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTlx4dVoejB1iF8fftEWvgq1mhVfBJfs_BOfIpcS-nwe0Pfb9n6qouPf0M_ZfrGJbbgY5s5fb3Fg1v9Rq6nqKn1WCUqONQh4-yWGTp5H8Czcc82-cho9B9HVX7LEK_JePu0piiUDg4l66c5MxFQzQPu9N6l9U8pJBg2UWIgVvColav_bXAlkrJlD4jfyYug9hXdY5_FBfKZFCROdiwzZBehmbUH4k4wlwXRwbf5-OaFplfHReef9HcQDpS4uMGpwv0mNHN8j4cFW8"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6"
+              >
+                <div class="flex gap-3">
+                  <a
+                    class="text-white hover:text-primary transition-colors"
+                    href="#"
+                    ><span class="material-icons text-xl">link</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <h4 class="text-xl font-bold text-slate-900 dark:text-white">
+              Elena Rodriguez
+            </h4>
+            <p class="text-primary font-medium">Marketing Strategy</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Map/Location Section -->
+    <section class="py-16 bg-slate-50 dark:bg-slate-900/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">
+              Our Global Presence
+            </h2>
+            <p class="text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+              While our headquarters is located in the heart of Silicon Valley,
+              our influence and team span across continents. We believe in being
+              where our clients need us.
+            </p>
+            <div class="space-y-6">
+              <div class="flex items-start gap-4">
+                <span class="material-icons text-primary">location_on</span>
+                <div>
+                  <h5 class="font-bold text-slate-900 dark:text-white">
+                    San Francisco, USA
+                  </h5>
+                  <p class="text-slate-500 text-sm">
+                    123 Innovation Drive, Suite 500<br />California, CA 94103
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-icons text-primary">phone</span>
+                <div>
+                  <h5 class="font-bold text-slate-900 dark:text-white">
+                    Contact Sales
+                  </h5>
+                  <p class="text-slate-500 text-sm">+1 (555) 123-4567</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden h-80 shadow-xl border border-white dark:border-slate-800"
+          >
+            <img
+              alt="World Map"
+              class="w-full h-full object-cover"
+              data-alt="A stylized global map showing connected locations"
+              data-location="San Francisco"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Lg6DCNe1lYA46gUBW4gEVt8Ybhcpnlsyx9e1GtUSYvlh7t3p_6MuvKCrXQzWYrZ3qW7GsrpCzG5YlvI_7Y96dsQnh0cHrtMlqPMuuLqm7pJ-qodEYhOwK2IkAYa4bw14y9Pe6Fc34SUIzJU4NPJeex8byPw7mRBMpa57eIba4v0pW0FtdqKC_rwC0zgVW2Xxn2q3T3nZZcheT_M7-cSDZaEx-3tCSdoDSgChi6DNibhwnWP-6iNToB_LZPkFtDDWGGGe_NGPaPg"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer CTA -->
+    <footer class="bg-primary py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-bold text-white mb-6">
+          Join our growing team
+        </h2>
+        <p class="text-white/80 text-lg mb-10 max-w-2xl mx-auto">
+          We're always looking for talented individuals who are passionate about
+          building the future.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <button
+            class="bg-white text-primary px-8 py-3 rounded-lg font-bold hover:bg-slate-50 transition-colors"
+          >
+            View Careers
+          </button>
+          <button
+            class="bg-primary-dark bg-opacity-20 border border-white/30 text-white px-8 py-3 rounded-lg font-bold hover:bg-white/10 transition-colors"
+          >
+            Contact Us
+          </button>
+        </div>
+      </div>
+    </footer>
+    <!-- Simple Bottom Footer -->
+    <div class="bg-slate-900 text-slate-500 py-8 text-sm">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4"
+      >
+        <p>© 2024 Corporate Excellence Inc. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a class="hover:text-white transition-colors" href="#"
+            >Privacy Policy</a
+          >
+          <a class="hover:text-white transition-colors" href="#"
+            >Terms of Service</a
+          >
+          <a class="hover:text-white transition-colors" href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

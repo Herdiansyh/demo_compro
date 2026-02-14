@@ -1,0 +1,355 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Create New Article | CorpFlow CMS</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#308ce8",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+              "neutral-light": "#f8fafc",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display"
+  >
+    <div class="flex h-screen overflow-hidden">
+      <!-- Sidebar Navigation -->
+      <aside
+        class="w-64 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col fixed h-full z-30"
+      >
+        <div class="p-6 flex items-center gap-3">
+          <div
+            class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"
+          >
+            <span class="material-icons text-white text-xl"
+              >corporate_fare</span
+            >
+          </div>
+          <h1
+            class="font-bold text-xl tracking-tight text-slate-800 dark:text-white"
+          >
+            CorpCMS
+          </h1>
+        </div>
+        <nav class="flex-1 px-4 py-4 space-y-1 overflow-y-auto">
+          <a
+            class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors group"
+            href="cms.html"
+          >
+            <span
+              class="material-icons text-slate-400 group-hover:text-primary"
+              >dashboard</span
+            >
+            <span class="font-medium">Dashboard</span>
+          </a>
+          <a
+            class="flex items-center gap-3 px-4 py-3 bg-primary/10 text-primary rounded-lg transition-colors group"
+            href="#"
+          >
+            <span class="material-icons">newspaper</span>
+            <span class="font-medium">News</span>
+          </a>
+          <a
+            class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors group"
+            href="#"
+          >
+            <span
+              class="material-icons text-slate-400 group-hover:text-primary"
+              >business_center</span
+            >
+            <span class="font-medium">Services</span>
+          </a>
+          <a
+            class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors group"
+            href="#"
+          >
+            <span
+              class="material-icons text-slate-400 group-hover:text-primary"
+              >groups</span
+            >
+            <span class="font-medium">Team</span>
+          </a>
+          <div
+            class="pt-4 pb-2 px-4 uppercase text-xs font-bold text-slate-400 tracking-wider"
+          >
+            System
+          </div>
+          <a
+            class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors group"
+            href="#"
+          >
+            <span
+              class="material-icons text-slate-400 group-hover:text-primary"
+              >settings</span
+            >
+            <span class="font-medium">Settings</span>
+          </a>
+        </nav>
+        <div class="p-4 border-t border-slate-200 dark:border-slate-800">
+          <div class="flex items-center gap-3 p-2">
+            <img
+              alt="Admin Avatar"
+              class="w-10 h-10 rounded-full"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhbBVQJmeifdQzvOLMEkChfdGHj4Lm9ILTKh1nr6Kd3q06usCL4ciisQVr0D4AzEzH_L7gXGAZUfKzblH72ofuhSnVUzbJNpYIB1p8tM-D6WpUzmZTFZ1WflJYsoPxhbOXRK_6th-QZ8Y7Sxy-ue9RjhCBZqV7mhC8ncccfv_HptZoeqGJm6NHVPGO9GjE4cJQ9qtWS66LvMyKScNEbKyBhpararI1e6WIuZ6gyl92BYeki01W7fGEcJyRhlWI1iSZtrWmEQDNqiE"
+            />
+            <div class="flex-1 min-w-0">
+              <p class="text-sm font-semibold truncate">Alex Rivera</p>
+              <p class="text-xs text-slate-500 truncate">Super Admin</p>
+            </div>
+            <a class="text-slate-400 hover:text-red-500" href="index.html">
+              <span class="material-icons">logout</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- Main Content Area -->
+      <main
+        class="flex-1 ml-64 overflow-y-auto bg-background-light dark:bg-background-dark"
+      >
+        <!-- Editor Top Bar -->
+        <header
+          class="sticky top-0 z-20 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm border-b border-slate-200 dark:border-slate-800 px-8 py-4 flex justify-between items-center"
+        >
+          <div class="flex items-center gap-4">
+            <a
+              class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors"
+              href="cms.html"
+            >
+              <span class="material-icons">arrow_back</span>
+            </a>
+            <h2 class="text-xl font-bold text-slate-800 dark:text-white">
+              Create New Article
+            </h2>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-xs text-slate-500 mr-2">Auto-saved 2m ago</span>
+            <button
+              class="px-4 py-2 border border-slate-300 dark:border-slate-700 rounded-lg text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300"
+            >
+              Preview
+            </button>
+            <button
+              class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-lg font-medium text-sm flex items-center gap-2 transition-colors shadow-lg shadow-primary/20"
+            >
+              <span class="material-icons text-sm">publish</span> Publish
+            </button>
+          </div>
+        </header>
+        <!-- Two Column Editor Layout -->
+        <div class="p-8 max-w-7xl mx-auto">
+          <div class="grid grid-cols-3 gap-8">
+            <!-- Main Editor Column -->
+            <div class="col-span-2 space-y-6">
+              <!-- Title Input -->
+              <div>
+                <input
+                  class="w-full text-4xl font-bold bg-transparent border-none placeholder-slate-300 dark:placeholder-slate-700 outline-none focus:ring-0 p-0 text-slate-900 dark:text-white"
+                  placeholder="Article Title..."
+                  type="text"
+                />
+              </div>
+              <!-- Rich Text Editor Toolbar (Mock) -->
+              <div
+                class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-t-xl p-2 flex items-center gap-1 sticky top-20 z-10"
+              >
+                <button
+                  class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded"
+                >
+                  <span class="material-icons text-lg">format_bold</span>
+                </button>
+                <button
+                  class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded"
+                >
+                  <span class="material-icons text-lg">format_italic</span>
+                </button>
+                <button
+                  class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded"
+                >
+                  <span class="material-icons text-lg">title</span>
+                </button>
+                <div class="h-4 w-px bg-slate-200 dark:bg-slate-700 mx-1"></div>
+                <button
+                  class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded"
+                >
+                  <span class="material-icons text-lg">link</span>
+                </button>
+                <button
+                  class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded"
+                >
+                  <span class="material-icons text-lg">image</span>
+                </button>
+                <button
+                  class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded"
+                >
+                  <span class="material-icons text-lg">format_quote</span>
+                </button>
+                <div class="h-4 w-px bg-slate-200 dark:bg-slate-700 mx-1"></div>
+                <button
+                  class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded"
+                >
+                  <span class="material-icons text-lg">format_list_bulleted</span>
+                </button>
+                <button
+                  class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded"
+                >
+                  <span class="material-icons text-lg">format_list_numbered</span>
+                </button>
+              </div>
+              <!-- Content Area -->
+              <div
+                class="bg-white dark:bg-slate-900 border border-t-0 border-slate-200 dark:border-slate-800 rounded-b-xl min-h-[500px] p-6 text-lg leading-relaxed text-slate-700 dark:text-slate-300"
+              >
+                <p>Start writing your amazing story here...</p>
+              </div>
+            </div>
+            <!-- Settings Sidebar -->
+            <div class="col-span-1 space-y-6">
+              <!-- Article Details Card -->
+              <div
+                class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm"
+              >
+                <h3 class="font-bold text-slate-900 dark:text-white mb-4">
+                  Article Details
+                </h3>
+                <div class="space-y-4">
+                  <div>
+                    <label
+                      class="block text-xs font-bold text-slate-500 uppercase mb-1"
+                      >Slug</label
+                    >
+                    <input
+                      class="w-full bg-slate-50 dark:bg-slate-800 border-none rounded-lg text-sm"
+                      placeholder="this-is-auto-generated"
+                      type="text"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      class="block text-xs font-bold text-slate-500 uppercase mb-1"
+                      >Category</label
+                    >
+                    <select
+                      class="w-full bg-slate-50 dark:bg-slate-800 border-none rounded-lg text-sm"
+                    >
+                      <option>Select Category</option>
+                      <option>Company News</option>
+                      <option>Industry Trends</option>
+                      <option>Product Updates</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label
+                      class="block text-xs font-bold text-slate-500 uppercase mb-1"
+                      >Author</label
+                    >
+                    <div
+                      class="flex items-center gap-2 p-2 bg-slate-50 dark:bg-slate-800 rounded-lg"
+                    >
+                      <img
+                        alt="Author"
+                        class="w-8 h-8 rounded-full"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhbBVQJmeifdQzvOLMEkChfdGHj4Lm9ILTKh1nr6Kd3q06usCL4ciisQVr0D4AzEzH_L7gXGAZUfKzblH72ofuhSnVUzbJNpYIB1p8tM-D6WpUzmZTFZ1WflJYsoPxhbOXRK_6th-QZ8Y7Sxy-ue9RjhCBZqV7mhC8ncccfv_HptZoeqGJm6NHVPGO9GjE4cJQ9qtWS66LvMyKScNEbKyBhpararI1e6WIuZ6gyl92BYeki01W7fGEcJyRhlWI1iSZtrWmEQDNqiE"
+                      />
+                      <span class="text-sm font-medium">Alex Rivera</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- SEO Settings Card -->
+              <div
+                class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm"
+              >
+                <h3 class="font-bold text-slate-900 dark:text-white mb-4">
+                  SEO Settings
+                </h3>
+                <div class="space-y-4">
+                  <div>
+                    <label
+                      class="block text-xs font-bold text-slate-500 uppercase mb-1"
+                      >Meta Title</label
+                    >
+                    <input
+                      class="w-full bg-slate-50 dark:bg-slate-800 border-none rounded-lg text-sm"
+                      placeholder="Title shown on search engines"
+                      type="text"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      class="block text-xs font-bold text-slate-500 uppercase mb-1"
+                      >Meta Description</label
+                    >
+                    <textarea
+                      class="w-full bg-slate-50 dark:bg-slate-800 border-none rounded-lg text-sm h-24 resize-none"
+                      placeholder="Brief summary for search results"
+                    ></textarea>
+                  </div>
+                </div>
+              </div>
+              <!-- Featured Image Card -->
+              <div
+                class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm"
+              >
+                <h3 class="font-bold text-slate-900 dark:text-white mb-4">
+                  Featured Image
+                </h3>
+                <div
+                  class="border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl p-8 flex flex-col items-center justify-center text-center hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors cursor-pointer"
+                >
+                  <span class="material-icons text-slate-400 text-3xl mb-2"
+                    >cloud_upload</span
+                  >
+                  <p class="text-xs text-slate-500">
+                    Click to upload or drag and drop
+                  </p>
+                  <p class="text-[10px] text-slate-400 mt-1">
+                    SVG, PNG, JPG or GIF (max. 2MB)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

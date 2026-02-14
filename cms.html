@@ -1,0 +1,425 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>CMS Dashboard | CorpFlow</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#308ce8",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+              "neutral-light": "#f8fafc",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display"
+  >
+    <div class="flex h-screen overflow-hidden">
+      <!-- Sidebar Navigation -->
+      <aside
+        class="w-64 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col fixed h-full z-30"
+      >
+        <div class="p-6 flex items-center gap-3">
+          <div
+            class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"
+          >
+            <span class="material-icons text-white text-xl"
+              >corporate_fare</span
+            >
+          </div>
+          <h1
+            class="font-bold text-xl tracking-tight text-slate-800 dark:text-white"
+          >
+            CorpCMS
+          </h1>
+        </div>
+        <nav class="flex-1 px-4 py-4 space-y-1 overflow-y-auto">
+          <a
+            class="flex items-center gap-3 px-4 py-3 bg-primary/10 text-primary rounded-lg transition-colors group"
+            href="cms.html"
+          >
+            <span class="material-icons">dashboard</span>
+            <span class="font-medium">Dashboard</span>
+          </a>
+          <a
+            class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors group"
+            href="#"
+          >
+            <span
+              class="material-icons text-slate-400 group-hover:text-primary"
+              >newspaper</span
+            >
+            <span class="font-medium">News</span>
+          </a>
+          <a
+            class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors group"
+            href="#"
+          >
+            <span
+              class="material-icons text-slate-400 group-hover:text-primary"
+              >business_center</span
+            >
+            <span class="font-medium">Services</span>
+          </a>
+          <a
+            class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors group"
+            href="#"
+          >
+            <span
+              class="material-icons text-slate-400 group-hover:text-primary"
+              >groups</span
+            >
+            <span class="font-medium">Team</span>
+          </a>
+          <div
+            class="pt-4 pb-2 px-4 uppercase text-xs font-bold text-slate-400 tracking-wider"
+          >
+            System
+          </div>
+          <a
+            class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors group"
+            href="#"
+          >
+            <span
+              class="material-icons text-slate-400 group-hover:text-primary"
+              >settings</span
+            >
+            <span class="font-medium">Settings</span>
+          </a>
+        </nav>
+        <div class="p-4 border-t border-slate-200 dark:border-slate-800">
+          <div class="flex items-center gap-3 p-2">
+            <img
+              alt="Admin Avatar"
+              class="w-10 h-10 rounded-full"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhbBVQJmeifdQzvOLMEkChfdGHj4Lm9ILTKh1nr6Kd3q06usCL4ciisQVr0D4AzEzH_L7gXGAZUfKzblH72ofuhSnVUzbJNpYIB1p8tM-D6WpUzmZTFZ1WflJYsoPxhbOXRK_6th-QZ8Y7Sxy-ue9RjhCBZqV7mhC8ncccfv_HptZoeqGJm6NHVPGO9GjE4cJQ9qtWS66LvMyKScNEbKyBhpararI1e6WIuZ6gyl92BYeki01W7fGEcJyRhlWI1iSZtrWmEQDNqiE"
+            />
+            <div class="flex-1 min-w-0">
+              <p class="text-sm font-semibold truncate">Alex Rivera</p>
+              <p class="text-xs text-slate-500 truncate">Super Admin</p>
+            </div>
+            <a class="text-slate-400 hover:text-red-500" href="index.html">
+              <span class="material-icons">logout</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- Main Content Area -->
+      <main class="flex-1 ml-64 overflow-y-auto bg-background-light dark:bg-background-dark">
+        <!-- Top Bar -->
+        <header
+          class="sticky top-0 z-20 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm border-b border-slate-200 dark:border-slate-800 px-8 py-4 flex justify-between items-center"
+        >
+          <h2 class="text-xl font-bold text-slate-800 dark:text-white">
+            News Management
+          </h2>
+          <div class="flex items-center gap-4">
+            <button
+              class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
+            >
+              <span class="material-icons">notifications</span>
+            </button>
+            <a
+              class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg font-medium text-sm flex items-center gap-2 transition-colors shadow-sm"
+              href="cms-editor.html"
+            >
+              <span class="material-icons text-sm">add</span> Create New
+            </a>
+          </div>
+        </header>
+        <!-- Dashboard Content -->
+        <div class="p-8">
+          <!-- Stats Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div
+              class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-slate-500 text-sm font-medium"
+                  >Total Articles</span
+                >
+                <span class="p-2 bg-blue-100 text-blue-600 rounded-lg">
+                  <span class="material-icons text-lg">article</span>
+                </span>
+              </div>
+              <div class="text-3xl font-bold text-slate-900 dark:text-white">
+                124
+              </div>
+              <p class="text-xs text-green-500 mt-2 font-medium flex items-center">
+                <span class="material-icons text-sm mr-1">trending_up</span> +12% from last month
+              </p>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-slate-500 text-sm font-medium"
+                  >Total Views</span
+                >
+                <span class="p-2 bg-purple-100 text-purple-600 rounded-lg">
+                  <span class="material-icons text-lg">visibility</span>
+                </span>
+              </div>
+              <div class="text-3xl font-bold text-slate-900 dark:text-white">
+                45.2k
+              </div>
+              <p class="text-xs text-green-500 mt-2 font-medium flex items-center">
+                <span class="material-icons text-sm mr-1">trending_up</span> +5.3% from last month
+              </p>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-slate-500 text-sm font-medium"
+                  >Avg. Reading Time</span
+                >
+                <span class="p-2 bg-orange-100 text-orange-600 rounded-lg">
+                  <span class="material-icons text-lg">schedule</span>
+                </span>
+              </div>
+              <div class="text-3xl font-bold text-slate-900 dark:text-white">
+                4m 12s
+              </div>
+              <p class="text-xs text-slate-400 mt-2 font-medium">
+                Consistent with last month
+              </p>
+            </div>
+          </div>
+          <!-- Filters & Search -->
+          <div
+            class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm mb-6 flex flex-col md:flex-row justify-between items-center gap-4"
+          >
+            <div class="relative w-full md:w-96">
+              <span
+                class="material-icons absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm"
+                >search</span
+              >
+              <input
+                class="w-full pl-9 pr-4 py-2 bg-slate-50 dark:bg-slate-800 border-none rounded-lg text-sm focus:ring-2 focus:ring-primary"
+                placeholder="Search articles..."
+                type="text"
+              />
+            </div>
+            <div class="flex items-center gap-3 w-full md:w-auto">
+              <select
+                class="bg-slate-50 dark:bg-slate-800 border-none text-slate-600 dark:text-slate-300 text-sm rounded-lg py-2 pl-3 pr-8 focus:ring-2 focus:ring-primary cursor-pointer"
+              >
+                <option>All Status</option>
+                <option>Published</option>
+                <option>Draft</option>
+                <option>Archived</option>
+              </select>
+              <select
+                class="bg-slate-50 dark:bg-slate-800 border-none text-slate-600 dark:text-slate-300 text-sm rounded-lg py-2 pl-3 pr-8 focus:ring-2 focus:ring-primary cursor-pointer"
+              >
+                <option>Newest First</option>
+                <option>Oldest First</option>
+                <option>Most Views</option>
+              </select>
+            </div>
+          </div>
+          <!-- News Table -->
+          <div
+            class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden"
+          >
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-800">
+                  <th
+                    class="p-4 text-xs font-bold text-slate-500 uppercase tracking-wider w-12"
+                  >
+                    <input
+                      class="rounded border-slate-300 text-primary focus:ring-primary"
+                      type="checkbox"
+                    />
+                  </th>
+                  <th
+                    class="p-4 text-xs font-bold text-slate-500 uppercase tracking-wider"
+                  >
+                    Article Title
+                  </th>
+                  <th
+                    class="p-4 text-xs font-bold text-slate-500 uppercase tracking-wider"
+                  >
+                    Status
+                  </th>
+                  <th
+                    class="p-4 text-xs font-bold text-slate-500 uppercase tracking-wider"
+                  >
+                    Category
+                  </th>
+                  <th
+                    class="p-4 text-xs font-bold text-slate-500 uppercase tracking-wider"
+                  >
+                    Date
+                  </th>
+                  <th
+                    class="p-4 text-xs font-bold text-slate-500 uppercase tracking-wider text-right"
+                  >
+                    Actions
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                <!-- Row 1 -->
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+                  <td class="p-4 text-slate-400">
+                    <input
+                      class="rounded border-slate-300 text-primary focus:ring-primary"
+                      type="checkbox"
+                    />
+                  </td>
+                  <td class="p-4">
+                    <div class="flex items-center gap-3">
+                      <img
+                        alt="Thumb"
+                        class="w-10 h-10 rounded object-cover"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQn7kXVQgUPFLfgPTSDv4u5kisdB0Le3UZI_T2AxuejTvnACnWI_ss52h6hCVt_w84PwjH2uMAHQn55-jrOVWhoOfOnorhto11CW7sXdMcc74mBiEgSX2AQykySvhrPOHC0WWRbj50aPnhCacFYDzzgPStBxCuRHV-ylqJ6InJkdyv9B6Dp4BH1J3p47QDkAgoWuEF17adcYSKGOLCTEZtFux3PK4nzsKtgP5po1fMdAt0zs3Bw19_j_Xjx_BQORmOAiqZ4zKOCOE"
+                      />
+                      <span
+                        class="font-medium text-slate-900 dark:text-white line-clamp-1"
+                        >Pioneering Sustainable Infrastructure</span
+                      >
+                    </div>
+                  </td>
+                  <td class="p-4">
+                    <span
+                      class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800"
+                    >
+                      Published
+                    </span>
+                  </td>
+                  <td class="p-4 text-sm text-slate-600 dark:text-slate-400">
+                    Sustainability
+                  </td>
+                  <td class="p-4 text-sm text-slate-600 dark:text-slate-400">
+                    Oct 24, 2023
+                  </td>
+                  <td class="p-4 text-right">
+                    <button
+                      class="text-slate-400 hover:text-primary transition-colors p-1"
+                    >
+                      <span class="material-icons text-lg">edit</span>
+                    </button>
+                    <button
+                      class="text-slate-400 hover:text-red-500 transition-colors p-1"
+                    >
+                      <span class="material-icons text-lg">delete</span>
+                    </button>
+                  </td>
+                </tr>
+                <!-- Row 2 -->
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+                  <td class="p-4 text-slate-400">
+                    <input
+                      class="rounded border-slate-300 text-primary focus:ring-primary"
+                      type="checkbox"
+                    />
+                  </td>
+                  <td class="p-4">
+                    <div class="flex items-center gap-3">
+                      <img
+                        alt="Thumb"
+                        class="w-10 h-10 rounded object-cover"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjJoonYji1W3_R4Abx0pPIBy7vLRjEMjICs7eTj9zBbQs1ePXfLWSTSXnqaQJmJb-MyqgOoh_l_SmI0sP3S5Jo-ZlZocbvfOv8etnTkH5LCt9FF4vnEx_Ya0PA42UGDkpVK8DITU7TmIUYtewrHbvrPcVYlJaMNyYOgJMBCB-LhYcG3DD01efmQL8PdJM2ZQuHlPyoFZ6jUztMP4AEABQJasJ2dJ57SucL4MfVSU78JHFF0jD1BTAj_PEa90IbAbt20WPxlmkW-p4"
+                      />
+                      <span
+                        class="font-medium text-slate-900 dark:text-white line-clamp-1"
+                        >Q3 Financial Results Draft</span
+                      >
+                    </div>
+                  </td>
+                  <td class="p-4">
+                    <span
+                      class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800"
+                    >
+                      Draft
+                    </span>
+                  </td>
+                  <td class="p-4 text-sm text-slate-600 dark:text-slate-400">
+                    Finance
+                  </td>
+                  <td class="p-4 text-sm text-slate-600 dark:text-slate-400">
+                    Oct 22, 2023
+                  </td>
+                  <td class="p-4 text-right">
+                    <button
+                      class="text-slate-400 hover:text-primary transition-colors p-1"
+                    >
+                      <span class="material-icons text-lg">edit</span>
+                    </button>
+                    <button
+                      class="text-slate-400 hover:text-red-500 transition-colors p-1"
+                    >
+                      <span class="material-icons text-lg">delete</span>
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <!-- Pagination -->
+            <div
+              class="px-6 py-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between"
+            >
+              <div class="text-sm text-slate-500">
+                Showing <span class="font-bold">1-10</span> of
+                <span class="font-bold">124</span> items
+              </div>
+              <div class="flex gap-2">
+                <button
+                  class="px-3 py-1 border border-slate-300 dark:border-slate-700 rounded text-sm text-slate-600 hover:bg-slate-50 disabled:opacity-50"
+                  disabled=""
+                >
+                  Prev
+                </button>
+                <button
+                  class="px-3 py-1 border border-slate-300 dark:border-slate-700 rounded text-sm text-slate-600 hover:bg-slate-50"
+                >
+                  Next
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

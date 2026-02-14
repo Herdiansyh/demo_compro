@@ -1,0 +1,89 @@
+<!-- All News Page -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>All News | Corporate Updates</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#308ce8",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 transition-colors duration-300"
+  >
+    <header class="py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-4xl font-bold text-slate-900 dark:text-white">
+          All News
+        </h1>
+        <p class="text-lg text-slate-600 dark:text-slate-400">
+          Stay updated with the latest corporate news and insights.
+        </p>
+      </div>
+    </header>
+    <section class="py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Example News Item -->
+          <div class="group cursor-pointer">
+            <div class="relative overflow-hidden rounded-2xl mb-6">
+              <img
+                alt="News Image"
+                class="w-full h-64 object-cover transform group-hover:scale-105 transition-transform duration-500"
+                src="https://via.placeholder.com/300"
+              />
+            </div>
+            <h4
+              class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors leading-snug"
+            >
+              Example News Title
+            </h4>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+              Brief description of the news content goes here.
+            </p>
+          </div>
+          <!-- Add more news items as needed -->
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,402 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>News Detail | Corporate Updates</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#308ce8",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+              "neutral-light": "#f8fafc",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display"
+  >
+    <!-- Standardized Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+          <div class="flex items-center gap-2">
+            <a href="index.html" class="flex items-center gap-2">
+              <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                <span class="material-icons text-white">corporate_fare</span>
+              </div>
+              <span class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">CORP<span class="text-primary text-3xl leading-none">.</span></span>
+            </a>
+          </div>
+          <div class="hidden md:flex items-center space-x-10">
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="about.html">About</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="services.html">Services</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="news.html">News</a>
+          </div>
+          <div>
+            <a class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-semibold transition-all shadow-lg shadow-primary/20" href="cms.html">CMS Dashboard</a>
+          </div>
+        </div>
+      </div>
+      <!-- Scroll Progress Bar -->
+      <div class="w-full h-1 bg-slate-200 dark:bg-slate-800">
+        <div class="h-full bg-primary w-0" id="scrollProgress"></div>
+      </div>
+    </nav>
+    <!-- Article Header -->
+    <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 pt-12 pb-16">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <div class="flex items-center justify-center gap-3 mb-6">
+          <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Sustainability</span>
+          <span class="text-slate-400 text-sm">•</span>
+          <span class="text-slate-500 dark:text-slate-400 text-sm font-medium">October 24, 2023</span>
+        </div>
+        <h1 class="text-4xl md:text-5xl font-bold mb-8 text-slate-900 dark:text-white leading-tight">
+          Pioneering Sustainable Infrastructure: Our Vision for the Next Decade
+        </h1>
+        <div class="flex items-center justify-center gap-4">
+          <img alt="Author" class="w-12 h-12 rounded-full border-2 border-white dark:border-slate-800 shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQd6hPLCkOvUgKV2uiOGtMIft8jn4fGWT7fesd5NDnNTguPLJZquqll116-HZxD1-kSbCytIUHiADPtTPryQ4AlNThPAjtiNVsf72lAxMfhSbfa2SkgsSxf2A6DgDhKuFPnSvwuEvFDPnA8KsWV9y_PrjSeaYr9LQS0hb9jFheNXY-8HsRmAo9U7O-l4wkF4GkZpTq9W-Qdv9Iapb0Z6UJhGkj-gavPRSuc4RuMCGwFpXr3oAp_fpcBRhtedGoqQsPuwuSbUwzzew"/>
+          <div class="text-left">
+            <p class="text-sm font-bold text-slate-900 dark:text-white">Marcus Richardson</p>
+            <p class="text-xs text-slate-500">Chief Strategy Officer</p>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col lg:flex-row gap-12">
+        <!-- Article Body -->
+        <article class="lg:w-2/3">
+          <div class="mb-10 rounded-2xl overflow-hidden shadow-sm">
+            <img alt="Article Cover" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQn7kXVQgUPFLfgPTSDv4u5kisdB0Le3UZI_T2AxuejTvnACnWI_ss52h6hCVt_w84PwjH2uMAHQn55-jrOVWhoOfOnorhto11CW7sXdMcc74mBiEgSX2AQykySvhrPOHC0WWRbj50aPnhCacFYDzzgPStBxCuRHV-ylqJ6InJkdyv9B6Dp4BH1J3p47QDkAgoWuEF17adcYSKGOLCTEZtFux3PK4nzsKtgP5po1fMdAt0zs3Bw19_j_Xjx_BQORmOAiqZ4zKOCOE"/>
+            <p class="text-center text-xs text-slate-400 mt-2 italic">
+              Concept design for our new net-zero headquarters
+            </p>
+          </div>
+          <div class="prose prose-lg dark:prose-invert max-w-none text-slate-600 dark:text-slate-300">
+            <p class="lead text-xl text-slate-800 dark:text-slate-200 mb-8">
+              We stand at a critical juncture in history where corporate responsibility can no longer be a footnote in an annual report. It must be the very foundation upon which we build our future. Today, I am proud to unveil our comprehensive roadmap for sustainable infrastructure development.
+            </p>
+            <h3>The Urgency of Now</h3>
+            <p>
+              Climate change is not a distant threat; it is a present reality. The industrial sector accounts for a significant portion of global carbon emissions. As leaders in infrastructure, we have both a responsibility and an opportunity to drive change. Our new initiative, <strong>GreenHorizon 2030</strong>, commits us to reducing our carbon footprint by 60% within the next seven years.
+            </p>
+            <p>
+              But reduction is not enough. We must innovate.
+            </p>
+            <blockquote class="border-l-4 border-primary pl-6 py-2 my-8 italic text-slate-800 dark:text-white bg-slate-50 dark:bg-slate-800/50 rounded-r-lg">
+              "We are not just building structures; we are building ecosystems that breathe, adapt, and sustain themselves."
+            </blockquote>
+            <h3>Core Pillars of GreenHorizon</h3>
+            <ul class="space-y-4 my-8">
+              <li class="flex gap-3">
+                <span class="material-icons text-primary mt-1">check_circle</span>
+                <span><strong>Material Innovation:</strong> Transitioning to 100% recycled steel and carbon-capturing concrete mixes for all new projects.</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="material-icons text-primary mt-1">check_circle</span>
+                <span><strong>Energy Independence:</strong> Implementing on-site renewable energy generation to power 80% of building operations.</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="material-icons text-primary mt-1">check_circle</span>
+                <span><strong>Smart Systems:</strong> Utilizing AI-driven building management systems to optimize energy consumption in real-time.</span>
+              </li>
+            </ul>
+            <p>
+              These are not aspirational goals. They are backed by a $500 million investment in R&amp;D and strategic partnerships with leading clean-tech firms.
+            </p>
+            <div class="my-10 bg-slate-100 dark:bg-slate-800 p-8 rounded-xl">
+              <h4 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">Case Study: The Vertex Hub</h4>
+              <p class="mb-4 text-sm">
+                Our pilot project in Seattle, The Vertex Hub, has already demonstrated a 40% reduction in energy usage compared to traditional LEED Platinum buildings.
+              </p>
+              <img alt="Vertex Hub Data" class="w-full rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjJoonYji1W3_R4Abx0pPIBy7vLRjEMjICs7eTj9zBbQs1ePXfLWSTSXnqaQJmJb-MyqgOoh_l_SmI0sP3S5Jo-ZlZocbvfOv8etnTkH5LCt9FF4vnEx_Ya0PA42UGDkpVK8DITU7TmIUYtewrHbvrPcVYlJaMNyYOgJMBCB-LhYcG3DD01efmQL8PdJM2ZQuHlPyoFZ6jUztMP4AEABQJasJ2dJ57SucL4MfVSU78JHFF0jD1BTAj_PEa90IbAbt20WPxlmkW-p4"/>
+            </div>
+            <h3>Looking Ahead</h3>
+            <p>
+              This transformation will not happen overnight. It requires collaboration across sectors, transparent reporting, and a relentless pursuit of better solutions. We invite our partners, competitors, and the community to join us in this endeavor.
+            </p>
+            <p>
+              Together, we can build a world that is not only functional but thriving for generations to come.
+            </p>
+          </div>
+          <!-- Share & Tags -->
+          <div class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+              <div class="flex flex-wrap gap-2">
+                <span class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full text-xs font-medium hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition-colors">#Sustainability</span>
+                <span class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full text-xs font-medium hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition-colors">#GreenTech</span>
+                <span class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full text-xs font-medium hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition-colors">#Innovation</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="text-sm font-bold text-slate-500">Share this:</span>
+                <div class="flex gap-2">
+                  <button class="w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center hover:opacity-90">
+                    <span class="material-icons text-sm">facebook</span>
+                  </button>
+                  <button class="w-8 h-8 rounded-full bg-sky-500 text-white flex items-center justify-center hover:opacity-90">
+                    <span class="material-icons text-sm">flutter_dash</span>
+                  </button>
+                  <button class="w-8 h-8 rounded-full bg-blue-700 text-white flex items-center justify-center hover:opacity-90">
+                    <span class="material-icons text-sm">work</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- Sidebar -->
+        <aside class="lg:w-1/3 space-y-8">
+          <!-- Author Bio -->
+          <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm text-center">
+            <img alt="Author" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQd6hPLCkOvUgKV2uiOGtMIft8jn4fGWT7fesd5NDnNTguPLJZquqll116-HZxD1-kSbCytIUHiADPtTPryQ4AlNThPAjtiNVsf72lAxMfhSbfa2SkgsSxf2A6DgDhKuFPnSvwuEvFDPnA8KsWV9y_PrjSeaYr9LQS0hb9jFheNXY-8HsRmAo9U7O-l4wkF4GkZpTq9W-Qdv9Iapb0Z6UJhGkj-gavPRSuc4RuMCGwFpXr3oAp_fpcBRhtedGoqQsPuwuSbUwzzew"/>
+            <h3 class="font-bold text-lg text-slate-900 dark:text-white">Marcus Richardson</h3>
+            <p class="text-primary text-sm font-medium mb-4">Chief Strategy Officer</p>
+            <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">
+              Marcus oversees global strategic initiatives and sustainability goals. He has over 15 years of experience in urban planning and corporate development.
+            </p>
+            <button class="w-full border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold py-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors text-sm">
+              View Profile
+            </button>
+          </div>
+          <!-- Related Articles -->
+          <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <h3 class="text-lg font-bold mb-4 text-slate-900 dark:text-white">Related Articles</h3>
+            <div class="space-y-4">
+              <a class="flex gap-4 group" href="#">
+                <img alt="Related" class="w-20 h-20 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQq_gqUu8O9iN7-OqKzYt0A7iFfR6oJvL9Q5cK2mP1I3H8lE7rZ9kX4nC0GjM5bV6xL3oQ2wA9sE8rD7tY6uF5iK1jH4lG3mN2oP9qR8sT7uV6wW5xY4z0A1bB2c3dE4fF5gH6iJ7kL8m9nO0pQ1rS2tU3vW4xY5zA6bC7dE8fF9gH0iJ1kL2m3nO4pQ5rS6tU7vW8xY9zA0bC1dE2fF3gH4iJ5kL6m7nO8pQ9rS0tU1vW2xY3zA4bC5dE6fF7gH8iJ9kL0m1nO2pQ3rS4tU5vW6xY7zA8bC9dE0fF1gH2iJ3kL4m5nO6pQ7rS8tU9"/>
+                <div>
+                  <h4 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors line-clamp-2">
+                    AI Governance: A New Framework
+                  </h4>
+                  <p class="text-xs text-slate-500 mt-1">Oct 10 • 4 min read</p>
+                </div>
+              </a>
+              <a class="flex gap-4 group" href="#">
+                <img alt="Related" class="w-20 h-20 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk3mIWyvd7KlkSLJ6_RVhPlNNw0w_SO3vgBvtbgLNhynFgmKivxq2qOUHbHfg-AQFI5LaiLwGDmIxeHDKGFklgMJtJ2OPiXDUURXSwi4pCY-obishTFJeHW06YlXSORoVHcIwE8k8bZiVGyUxmx4eZMXOiGgonJ8qyAZLwbtLQVAZ_szOL_aqxe6ComocpKE-jU2Hjr5eEonrffbqGqsm-yyCHv_PH3LkDiXTjqHDsulFwsIqeT0z2qdzdcWWi3IQgOvXAwF1AqC8"/>
+                <div>
+                  <h4 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors line-clamp-2">
+                    The Hybrid Work Paradox
+                  </h4>
+                  <p class="text-xs text-slate-500 mt-1">Oct 15 • 6 min read</p>
+                </div>
+              </a>
+              <a class="flex gap-4 group" href="#">
+                <img alt="Related" class="w-20 h-20 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjJoonYji1W3_R4Abx0pPIBy7vLRjEMjICs7eTj9zBbQs1ePXfLWSTSXnqaQJmJb-MyqgOoh_l_SmI0sP3S5Jo-ZlZocbvfOv8etnTkH5LCt9FF4vnEx_Ya0PA42UGDkpVK8DITU7TmIUYtewrHbvrPcVYlJaMNyYOgJMBCB-LhYcG3DD01efmQL8PdJM2ZQuHlPyoFZ6jUztMP4AEABQJasJ2dJ57SucL4MfVSU78JHFF0jD1BTAj_PEa90IbAbt20WPxlmkW-p4"/>
+                <div>
+                  <h4 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors line-clamp-2">
+                    Quarterly Earnings Report
+                  </h4>
+                  <p class="text-xs text-slate-500 mt-1">Oct 18 • 3 min read</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-white dark:bg-background-dark pt-20 pb-10 border-t border-slate-200 dark:border-slate-800 mt-12"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"
+        >
+          <div class="col-span-1 md:col-span-2 lg:col-span-1">
+            <div class="flex items-center gap-2 mb-6">
+              <div
+                class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"
+              >
+                <span class="material-icons text-white text-sm"
+                  >corporate_fare</span
+                >
+              </div>
+              <span
+                class="text-lg font-bold tracking-tight text-neutral-dark dark:text-white"
+                >CORPFLOW</span
+              >
+            </div>
+            <p class="text-slate-500 dark:text-slate-400 mb-6 leading-relaxed">
+              Leading provider of enterprise-level operational and strategy
+              solutions. Helping businesses grow since 2012.
+            </p>
+            <div class="flex gap-4">
+              <a
+                class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:bg-primary/10 text-primary transition-all"
+                href="#"
+              >
+                <span class="material-icons text-xl">facebook</span>
+              </a>
+              <a
+                class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:bg-primary/10 text-primary transition-all"
+                href="#"
+              >
+                <span class="material-icons text-xl">alternate_email</span>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h5 class="text-neutral-dark dark:text-white font-bold mb-6">
+              Services
+            </h5>
+            <ul class="space-y-4">
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Strategy</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Consulting</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Cloud Transformation</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Security Operations</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5 class="text-neutral-dark dark:text-white font-bold mb-6">
+              Company
+            </h5>
+            <ul class="space-y-4">
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Press Release</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5 class="text-neutral-dark dark:text-white font-bold mb-6">
+              Subscribe
+            </h5>
+            <p class="text-slate-500 mb-4 text-sm">
+              Get the latest business insights delivered to your inbox.
+            </p>
+            <div class="flex">
+              <input
+                class="w-full px-4 py-2 rounded-l-lg border border-slate-200 dark:border-slate-700 bg-background-light dark:bg-background-dark focus:ring-1 focus:ring-primary focus:border-primary outline-none text-sm"
+                placeholder="Email address"
+                type="email"
+              />
+              <button
+                class="bg-primary text-white px-4 py-2 rounded-r-lg hover:bg-primary/90 transition-all"
+              >
+                <span class="material-icons text-sm">send</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <p class="text-sm text-slate-500">
+            © 2024 CorpFlow Solutions Inc. All rights reserved.
+          </p>
+          <div class="flex gap-8">
+            <a
+              class="text-xs text-slate-500 hover:text-primary uppercase tracking-widest font-bold"
+              href="#"
+              >Privacy Policy</a
+            >
+            <a
+              class="text-xs text-slate-500 hover:text-primary uppercase tracking-widest font-bold"
+              href="#"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Scroll Progress Bar
+      const scrollProgress = document.getElementById("scrollProgress");
+      window.addEventListener("scroll", () => {
+        const scrollTop =
+          document.documentElement.scrollTop || document.body.scrollTop;
+        const scrollHeight =
+          document.documentElement.scrollHeight -
+          document.documentElement.clientHeight;
+        const scrollPercentage = (scrollTop / scrollHeight) * 100;
+        scrollProgress.style.width = scrollPercentage + "%";
+      });
+    </script>
+  </body>
+</html>

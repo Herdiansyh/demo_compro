@@ -1,0 +1,624 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Company News | Corporate Updates</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#308ce8",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+              "neutral-light": "#f8fafc",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display"
+  >
+    <!-- Standardized Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+          <div class="flex items-center gap-2">
+            <a href="index.html" class="flex items-center gap-2">
+              <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                <span class="material-icons text-white">corporate_fare</span>
+              </div>
+              <span class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">CORP<span class="text-primary text-3xl leading-none">.</span></span>
+            </a>
+          </div>
+          <div class="hidden md:flex items-center space-x-10">
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="about.html">About</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="services.html">Services</a>
+            <a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary transition-colors" href="news.html">News</a>
+          </div>
+          <div>
+            <a class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-semibold transition-all shadow-lg shadow-primary/20" href="cms.html">CMS Dashboard</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Page Header / Breadcrumbs -->
+    <div class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="flex mb-4 text-sm font-medium text-slate-500">
+          <ol class="inline-flex items-center space-x-1 md:space-x-3">
+            <li class="inline-flex items-center">
+              <a
+                class="hover:text-primary flex items-center gap-1"
+                href="index.html"
+              >
+                <span class="material-icons text-sm">home</span> Home
+              </a>
+            </li>
+            <li aria-current="page">
+              <div class="flex items-center">
+                <span class="material-icons text-sm mx-1">chevron_right</span>
+                <span class="text-primary">News &amp; Insights</span>
+              </div>
+            </li>
+          </ol>
+        </nav>
+        <h1 class="text-3xl font-bold text-slate-900 dark:text-white">
+          News &amp; Insights
+        </h1>
+        <p class="mt-2 text-slate-600 dark:text-slate-400 max-w-2xl">
+          Stay updated with the latest trends, company announcements, and
+          industry analysis from our team of experts.
+        </p>
+      </div>
+    </div>
+    <!-- Main Content Layout -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col lg:flex-row gap-12">
+        <!-- News Feed Column -->
+        <div class="lg:w-2/3 space-y-12">
+          <!-- Featured Article (Large) -->
+          <article
+            class="group cursor-pointer border-b border-slate-200 dark:border-slate-800 pb-12"
+          >
+            <div class="relative overflow-hidden rounded-2xl mb-6">
+              <img
+                alt="Featured News"
+                class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-700"
+                data-alt="Modern sustainable architecture building with greenery"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQn7kXVQgUPFLfgPTSDv4u5kisdB0Le3UZI_T2AxuejTvnACnWI_ss52h6hCVt_w84PwjH2uMAHQn55-jrOVWhoOfOnorhto11CW7sXdMcc74mBiEgSX2AQykySvhrPOHC0WWRbj50aPnhCacFYDzzgPStBxCuRHV-ylqJ6InJkdyv9B6Dp4BH1J3p47QDkAgoWuEF17adcYSKGOLCTEZtFux3PK4nzsKtgP5po1fMdAt0zs3Bw19_j_Xjx_BQORmOAiqZ4zKOCOE"
+              />
+              <div
+                class="absolute top-4 left-4 bg-white/90 backdrop-blur text-slate-900 text-xs font-bold px-3 py-1.5 rounded-md uppercase tracking-wider shadow-sm"
+              >
+                Featured
+              </div>
+            </div>
+            <div class="flex items-center gap-4 text-sm text-slate-500 mb-3">
+              <span class="font-bold text-primary uppercase tracking-wider"
+                >Sustainability</span
+              >
+              <span>•</span>
+              <span>October 24, 2023</span>
+              <span>•</span>
+              <span>5 min read</span>
+            </div>
+            <h2
+              class="text-3xl font-bold mb-4 text-slate-900 dark:text-white group-hover:text-primary transition-colors"
+            >
+              <a href="news-detail.html">Pioneering Sustainable Infrastructure: Our Vision for the Next
+              Decade</a>
+            </h2>
+            <p
+              class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6 text-lg"
+            >
+              As the global landscape shifts towards green energy, we are
+              redefining what it means to build resilient and responsible
+              corporate ecosystems. Learn about our new initiatives...
+            </p>
+            <div class="flex items-center gap-3">
+              <img
+                alt="Author"
+                class="w-10 h-10 rounded-full object-cover"
+                data-alt="Portrait of male author"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQd6hPLCkOvUgKV2uiOGtMIft8jn4fGWT7fesd5NDnNTguPLJZquqll116-HZxD1-kSbCytIUHiADPtTPryQ4AlNThPAjtiNVsf72lAxMfhSbfa2SkgsSxf2A6DgDhKuFPnSvwuEvFDPnA8KsWV9y_PrjSeaYr9LQS0hb9jFheNXY-8HsRmAo9U7O-l4wkF4GkZpTq9W-Qdv9Iapb0Z6UJhGkj-gavPRSuc4RuMCGwFpXr3oAp_fpcBRhtedGoqQsPuwuSbUwzzew"
+              />
+              <div>
+                <p
+                  class="text-sm font-bold text-slate-900 dark:text-white leading-none"
+                >
+                  Marcus Richardson
+                </p>
+                <p class="text-xs text-slate-500 mt-1">
+                  Chief Strategy Officer
+                </p>
+              </div>
+            </div>
+          </article>
+          <!-- Standard Article List -->
+          <div class="grid md:grid-cols-2 gap-10">
+            <!-- Article 1 -->
+            <article class="flex flex-col h-full group">
+              <div class="mb-4 overflow-hidden rounded-xl">
+                <img
+                  alt="News Thumb"
+                  class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Team analyzing financial charts on tablet"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjJoonYji1W3_R4Abx0pPIBy7vLRjEMjICs7eTj9zBbQs1ePXfLWSTSXnqaQJmJb-MyqgOoh_l_SmI0sP3S5Jo-ZlZocbvfOv8etnTkH5LCt9FF4vnEx_Ya0PA42UGDkpVK8DITU7TmIUYtewrHbvrPcVYlJaMNyYOgJMBCB-LhYcG3DD01efmQL8PdJM2ZQuHlPyoFZ6jUztMP4AEABQJasJ2dJ57SucL4MfVSU78JHFF0jD1BTAj_PEa90IbAbt20WPxlmkW-p4"
+                />
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-slate-500 mb-2 uppercase font-bold tracking-wider"
+              >
+                <span class="text-primary">Finance</span>
+                <span>•</span>
+                <span>Oct 18</span>
+              </div>
+              <h3
+                class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors"
+              >
+                <a href="#">Quarterly Earnings: Outperforming Market Expectations</a>
+              </h3>
+              <p
+                class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-4 flex-grow"
+              >
+                A deep dive into the numbers behind our record-breaking Q3
+                performance and what it means for investors.
+              </p>
+              <a
+                class="inline-flex items-center text-primary font-bold text-sm hover:underline"
+                href="#"
+              >
+                Read Article <span class="material-icons text-sm ml-1">arrow_forward</span>
+              </a>
+            </article>
+            <!-- Article 2 -->
+            <article class="flex flex-col h-full group">
+              <div class="mb-4 overflow-hidden rounded-xl">
+                <img
+                  alt="News Thumb"
+                  class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Diverse group of employees laughing in office"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk3mIWyvd7KlkSLJ6_RVhPlNNw0w_SO3vgBvtbgLNhynFgmKivxq2qOUHbHfg-AQFI5LaiLwGDmIxeHDKGFklgMJtJ2OPiXDUURXSwi4pCY-obishTFJeHW06YlXSORoVHcIwE8k8bZiVGyUxmx4eZMXOiGgonJ8qyAZLwbtLQVAZ_szOL_aqxe6ComocpKE-jU2Hjr5eEonrffbqGqsm-yyCHv_PH3LkDiXTjqHDsulFwsIqeT0z2qdzdcWWi3IQgOvXAwF1AqC8"
+                />
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-slate-500 mb-2 uppercase font-bold tracking-wider"
+              >
+                <span class="text-primary">Culture</span>
+                <span>•</span>
+                <span>Oct 15</span>
+              </div>
+              <h3
+                class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors"
+              >
+                <a href="#">The Hybrid Work Paradox: Lessons Learned</a>
+              </h3>
+              <p
+                class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-4 flex-grow"
+              >
+                Data-driven insights from our first year of global flexible
+                working arrangements and employee feedback.
+              </p>
+              <a
+                class="inline-flex items-center text-primary font-bold text-sm hover:underline"
+                href="#"
+              >
+                Read Article <span class="material-icons text-sm ml-1">arrow_forward</span>
+              </a>
+            </article>
+            <!-- Article 3 -->
+            <article class="flex flex-col h-full group">
+              <div class="mb-4 overflow-hidden rounded-xl">
+                <img
+                  alt="News Thumb"
+                  class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Digital blue network lines connecting dots"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQq_gqUu8O9iN7-OqKzYt0A7iFfR6oJvL9Q5cK2mP1I3H8lE7rZ9kX4nC0GjM5bV6xL3oQ2wA9sE8rD7tY6uF5iK1jH4lG3mN2oP9qR8sT7uV6wW5xY4z0A1bB2c3dE4fF5gH6iJ7kL8m9nO0pQ1rS2tU3vW4xY5zA6bC7dE8fF9gH0iJ1kL2m3nO4pQ5rS6tU7vW8xY9zA0bC1dE2fF3gH4iJ5kL6m7nO8pQ9rS0tU1vW2xY3zA4bC5dE6fF7gH8iJ9kL0m1nO2pQ3rS4tU5vW6xY7zA8bC9dE0fF1gH2iJ3kL4m5nO6pQ7rS8tU9"
+                />
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-slate-500 mb-2 uppercase font-bold tracking-wider"
+              >
+                <span class="text-primary">Tech</span>
+                <span>•</span>
+                <span>Oct 10</span>
+              </div>
+              <h3
+                class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors"
+              >
+                <a href="#">AI Governance: A New Framework</a>
+              </h3>
+              <p
+                class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-4 flex-grow"
+              >
+                Establishing ethical boundaries and operational standards for
+                artificial intelligence in the enterprise.
+              </p>
+              <a
+                class="inline-flex items-center text-primary font-bold text-sm hover:underline"
+                href="#"
+              >
+                Read Article <span class="material-icons text-sm ml-1">arrow_forward</span>
+              </a>
+            </article>
+            <!-- Article 4 -->
+            <article class="flex flex-col h-full group">
+              <div class="mb-4 overflow-hidden rounded-xl">
+                <img
+                  alt="News Thumb"
+                  class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Hand shake between two professional people"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSg2B7H5oW4yL8mK1vQ9nP3rF6tJ0uE5iG4hX2dC9sB7lA4pM3oN1qR5sT8uV6wX9yZ0bC2dE4fF6gH8iJ0kL2m4nO6pQ8rS0tU2vW4xY6zA8bC8dE0fF2gH4iJ6kL8m0nO2pQ4rS6tU8vW0xY2zA4bC6dE8fF0gH2iJ4kL6m8nO0pQ2rS4tU6vW8xY0zA2bC4dE6fF8gH0iJ2kL4m6nO8pQ0rS2tU4vW6xY8zA0bC2dE4fF6gH8iJ0kL2m4nO6pQ8rS0tU2vW4xY6zA8bC0dE2fF4gH6iJ8kL0"
+                />
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-slate-500 mb-2 uppercase font-bold tracking-wider"
+              >
+                <span class="text-primary">Partnership</span>
+                <span>•</span>
+                <span>Oct 05</span>
+              </div>
+              <h3
+                class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors"
+              >
+                <a href="#">Strategic Alliance with TechGiant Corp</a>
+              </h3>
+              <p
+                class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-4 flex-grow"
+              >
+                Expanding our service capabilities through a new joint venture
+                focused on cloud infrastructure.
+              </p>
+              <a
+                class="inline-flex items-center text-primary font-bold text-sm hover:underline"
+                href="#"
+              >
+                Read Article <span class="material-icons text-sm ml-1">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+          <!-- Pagination -->
+          <div class="pt-12 border-t border-slate-200 dark:border-slate-800">
+            <div class="flex items-center justify-between">
+              <button
+                class="px-4 py-2 border border-slate-300 dark:border-slate-700 rounded-lg text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors disabled:opacity-50"
+                disabled=""
+              >
+                Previous
+              </button>
+              <div class="flex gap-2">
+                <button
+                  class="w-10 h-10 bg-primary text-white rounded-lg text-sm font-bold"
+                >
+                  1
+                </button>
+                <button
+                  class="w-10 h-10 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg text-sm font-medium transition-colors"
+                >
+                  2
+                </button>
+                <button
+                  class="w-10 h-10 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg text-sm font-medium transition-colors"
+                >
+                  3
+                </button>
+                <span class="w-10 h-10 flex items-center justify-center"
+                  >...</span
+                >
+                <button
+                  class="w-10 h-10 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg text-sm font-medium transition-colors"
+                >
+                  8
+                </button>
+              </div>
+              <button
+                class="px-4 py-2 border border-slate-300 dark:border-slate-700 rounded-lg text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+              >
+                Next
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Sidebar Widget Column -->
+        <aside class="lg:w-1/3 space-y-8">
+          <!-- Search Widget -->
+          <div
+            class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm"
+          >
+            <h3 class="text-lg font-bold mb-4 text-slate-900 dark:text-white">
+              Search
+            </h3>
+            <div class="relative">
+              <input
+                class="w-full pl-10 pr-4 py-3 bg-slate-50 dark:bg-slate-800 border-none rounded-xl text-sm focus:ring-2 focus:ring-primary"
+                placeholder="Search articles..."
+                type="text"
+              />
+              <span
+                class="material-icons absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
+                >search</span
+              >
+            </div>
+          </div>
+          <!-- Categories Widget -->
+          <div
+            class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm"
+          >
+            <h3 class="text-lg font-bold mb-4 text-slate-900 dark:text-white">
+              Categories
+            </h3>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 transition-colors group"
+                  href="#"
+                >
+                  <span>Corporate News</span>
+                  <span
+                    class="bg-slate-100 dark:bg-slate-700 text-xs px-2 py-1 rounded-full group-hover:bg-primary group-hover:text-white transition-colors"
+                    >24</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 transition-colors group"
+                  href="#"
+                >
+                  <span>Industry Trends</span>
+                  <span
+                    class="bg-slate-100 dark:bg-slate-700 text-xs px-2 py-1 rounded-full group-hover:bg-primary group-hover:text-white transition-colors"
+                    >18</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 transition-colors group"
+                  href="#"
+                >
+                  <span>Product Updates</span>
+                  <span
+                    class="bg-slate-100 dark:bg-slate-700 text-xs px-2 py-1 rounded-full group-hover:bg-primary group-hover:text-white transition-colors"
+                    >12</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 transition-colors group"
+                  href="#"
+                >
+                  <span>Culture &amp; Careers</span>
+                  <span
+                    class="bg-slate-100 dark:bg-slate-700 text-xs px-2 py-1 rounded-full group-hover:bg-primary group-hover:text-white transition-colors"
+                    >9</span
+                  >
+                </a>
+              </li>
+            </ul>
+          </div>
+          <!-- Newsletter Widget -->
+          <div
+            class="bg-primary rounded-2xl p-8 text-center text-white relative overflow-hidden"
+          >
+            <div
+              class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16"
+            ></div>
+            <div
+              class="absolute bottom-0 left-0 w-24 h-24 bg-white/10 rounded-full -ml-12 -mb-12"
+            ></div>
+            <div class="relative z-10">
+              <span class="material-icons text-4xl mb-4">mail_outline</span>
+              <h3 class="text-xl font-bold mb-2">Subscribe to Insights</h3>
+              <p class="text-white/80 text-sm mb-6">
+                Get the latest news and analysis delivered straight to your
+                inbox.
+              </p>
+              <input
+                class="w-full px-4 py-3 rounded-lg border-none text-slate-900 text-sm mb-3 focus:ring-2 focus:ring-white/50"
+                placeholder="Your email address"
+                type="email"
+              />
+              <button
+                class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-lg transition-colors text-sm"
+              >
+                Subscribe Now
+              </button>
+              <p class="text-[10px] text-white/60 mt-4">
+                No spam, unsubscribe at any time.
+              </p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-white dark:bg-background-dark pt-20 pb-10 border-t border-slate-200 dark:border-slate-800 mt-12"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"
+        >
+          <div class="col-span-1 md:col-span-2 lg:col-span-1">
+            <div class="flex items-center gap-2 mb-6">
+              <div
+                class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"
+              >
+                <span class="material-icons text-white text-sm"
+                  >corporate_fare</span
+                >
+              </div>
+              <span
+                class="text-lg font-bold tracking-tight text-neutral-dark dark:text-white"
+                >CORPFLOW</span
+              >
+            </div>
+            <p class="text-slate-500 dark:text-slate-400 mb-6 leading-relaxed">
+              Leading provider of enterprise-level operational and strategy
+              solutions. Helping businesses grow since 2012.
+            </p>
+            <div class="flex gap-4">
+              <a
+                class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:bg-primary/10 text-primary transition-all"
+                href="#"
+              >
+                <span class="material-icons text-xl">facebook</span>
+              </a>
+              <a
+                class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:bg-primary/10 text-primary transition-all"
+                href="#"
+              >
+                <span class="material-icons text-xl">alternate_email</span>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h5 class="text-neutral-dark dark:text-white font-bold mb-6">
+              Services
+            </h5>
+            <ul class="space-y-4">
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Strategy</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Consulting</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Cloud Transformation</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Security Operations</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5 class="text-neutral-dark dark:text-white font-bold mb-6">
+              Company
+            </h5>
+            <ul class="space-y-4">
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Press Release</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-slate-500 hover:text-primary transition-colors"
+                  href="#"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5 class="text-neutral-dark dark:text-white font-bold mb-6">
+              Subscribe
+            </h5>
+            <p class="text-slate-500 mb-4 text-sm">
+              Get the latest business insights delivered to your inbox.
+            </p>
+            <div class="flex">
+              <input
+                class="w-full px-4 py-2 rounded-l-lg border border-slate-200 dark:border-slate-700 bg-background-light dark:bg-background-dark focus:ring-1 focus:ring-primary focus:border-primary outline-none text-sm"
+                placeholder="Email address"
+                type="email"
+              />
+              <button
+                class="bg-primary text-white px-4 py-2 rounded-r-lg hover:bg-primary/90 transition-all"
+              >
+                <span class="material-icons text-sm">send</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <p class="text-sm text-slate-500">
+            © 2024 CorpFlow Solutions Inc. All rights reserved.
+          </p>
+          <div class="flex gap-8">
+            <a
+              class="text-xs text-slate-500 hover:text-primary uppercase tracking-widest font-bold"
+              href="#"
+              >Privacy Policy</a
+            >
+            <a
+              class="text-xs text-slate-500 hover:text-primary uppercase tracking-widest font-bold"
+              href="#"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
